@@ -1,0 +1,63 @@
+recipe_data = {
+    "ingredients": [
+        "Rice",
+        "Chicken",
+        "Egg",
+        "Tomato",
+        "Onion",
+        "Potato",
+        "Carrot",
+        "Beans",
+        "Milk",
+        "Cheese",
+        "Butter",
+        "Bread",
+        "Flour",
+        "Sugar",
+        "Salt",
+        "Black Pepper",
+        "Garlic",
+        "Ginger",
+        "Cooking Oil",
+        "Coriander"
+    ],
+
+    "recipes": [
+        {
+            "name": "Vegetable Fried Rice",
+            "description": "A flavorful rice dish cooked with mixed vegetables and spices.",
+            "eta_preparation": "30 minutes"
+        },
+        {
+            "name": "Chicken Curry",
+            "description": "Tender chicken cooked in a rich and spicy curry gravy.",
+            "eta_preparation": "45 minutes"
+        },
+        {
+            "name": "Omelette",
+            "description": "A quick egg dish made with onions, tomatoes, and spices.",
+            "eta_preparation": "10 minutes"
+        },
+        {
+            "name": "Grilled Cheese Sandwich",
+            "description": "Bread filled with cheese and grilled until golden brown.",
+            "eta_preparation": "15 minutes"
+        },
+        {
+            "name": "Mashed Potato",
+            "description": "Creamy mashed potatoes prepared with butter and milk.",
+            "eta_preparation": "25 minutes"
+        },
+        {
+            "name": "Vegetable Soup",
+            "description": "A healthy soup made using fresh vegetables and herbs.",
+            "eta_preparation": "35 minutes"
+        }
+    ]
+}
+
+# Example usage
+
+print(recipe_data["recipes"][0]["name"])
+print(recipe_data["recipes"][1]["description"])
+print(recipe_data["recipes"][2]["eta_preparation"])
